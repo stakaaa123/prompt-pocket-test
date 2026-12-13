@@ -1,4 +1,4 @@
-const CACHE='prompt-pocket-integrated-v1.3:'+self.registration.scope;
+const CACHE='prompt-pocket-integrated-v1.4:'+self.registration.scope;
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['./','./index.html','./app.css','./app.js','./integrated.js','./manifest.json','./icon-192.png','./icon-512.png','./generation/','./generation/index.html','./generation/app.js','./generation/generation.js','./generation/manifest.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
